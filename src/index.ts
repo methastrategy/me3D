@@ -13,7 +13,7 @@ export const APP_METADATA = {
   tagline: 'WebGL Polygon Modeling & PBR Spatial Staging Studio',
   category: 'AUDIO_3D',
   version: '1.0.0',
-  status: 'production',
+  status: 'preview',
   inspiredBy: 'Blender / Three.js Editor (mrdoob/three.js)',
   supportedExtensions: [".gltf",".glb",".obj",".stl"],
   privacyInvariant: '100% In-Device RAM Privacy (Zero-Cloud Upload)'
@@ -27,17 +27,21 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
   const shell = new StudioShell({
     appId: 'me3d',
     appName: 'me3D',
-    appTag: 'Blender Pro',
+    appTag: 'Preview',
+    showUpdateBtn: false,
+    autoSteamStartup: false,
     version: '1.0.0',
     documentTitle: 'me3D Studio — WebGL Polygon Modeling & PBR Spatial Staging Studio',
     theme: 'obsidian',
     menu: [
     {
         "id": "file",
+        "disabled": true,
         "label": "File",
         "items": [
             {
                 "id": "export-gltf",
+                "disabled": true,
                 "label": "Export GLTF 2.0"
             }
         ]
@@ -49,18 +53,22 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
         "tools": [
             {
                 "id": "orbit",
+                "disabled": true,
                 "label": "Orbit"
             },
             {
                 "id": "pan",
+                "disabled": true,
                 "label": "Pan"
             },
             {
                 "id": "extrude",
+                "disabled": true,
                 "label": "Extrude"
             },
             {
                 "id": "pbr",
+                "disabled": true,
                 "label": "PBR Staging"
             }
         ]
@@ -75,7 +83,7 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
         content: "<div style=\"padding: 10px; font-size: 11px; color: #f1f5f9;\">Scene > Mesh: Isometric_Chassis</div>"
       },
       center: {
-        content: "<div style=\"display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; background: #08090d; color: #f59e0b;\">WebGL 3D Viewport & Perspective Grid</div>"
+        content: "<div style=\"display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; background: #08090d; color: #f59e0b;\">Preview • 3D viewport layout sample</div>"
       },
       right: {
         title: 'PBR Materials',
@@ -93,16 +101,6 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
         "content": "me3D WebGL Active · 14,280 Polygons"
     }
 ]
-    },
-    update: {
-      currentVersion: '1.0.0',
-      latestVersion: '1.0.0',
-      releaseDate: '2026-11-23',
-      changelog: [
-        'Initialized with centralized @mecraft/studio-shell standard',
-        '3-Pane professional desktop cockpit layout',
-        '100% In-Device RAM Privacy verification'
-      ]
     }
   });
 
