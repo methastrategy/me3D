@@ -1,7 +1,7 @@
 /**
  * @file me3D (me3d)
  * me3D Studio — WebGL Polygon Modeling & PBR Spatial Staging Studio
- * Part of meCraft Creative & Document Suite
+ * Part of meApp Creative & Document Suite
  */
 
 import { StudioShell } from '@mecraft/studio-shell';
